@@ -28,7 +28,6 @@ export interface BlogPost {
   title: string;
   date: string;
   excerpt: string;
-  content: string;
   tags: string[];
 }
 

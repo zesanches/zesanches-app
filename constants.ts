@@ -3,19 +3,12 @@ import { AppContent } from './types';
 const COMMON_DATA = {
   name: "José Sanches",
   email: "josemanoelmalassise@gmail.com",
-  linkedin: "https://www.linkedin.com/in/josemalassise353380227",
-  github: "https://github.com/zesanches",
-  skills: [
-    {
-      category: "Tech Stack",
-      items: ["React", "TypeScript", "JavaScript", "Next.js", "Node.js", "Git"]
-    },
-    {
-      category: "Metodologias & Outros",
-      items: ["Scrum", "Component Library (Shadcn UI, Material UI, Radix UI, etc.)", "Integração Backend", "Push Notifications", "Gerenciamento de Estado Global (Zustand, Redux, Context API)", "Websocket"]
-    }
-  ]
+  linkedin: "https://www.linkedin.com/in/jose-malassise",
+  github: "https://github.com/zesanches"
 };
+
+const FRONT_END_SKILLS = ["React", "Next.js", "React Native", "TypeScript", "JavaScript", "Redux", "HTML", "CSS", "Tailwind CSS"];
+const INTEGRATION_SKILLS = ["Node.js", "NestJS", "WebSocket", "PostgreSQL", "Git", "Scrum"];
 
 export const CONTENT_PT: AppContent = {
   nav: {
@@ -37,46 +30,61 @@ export const CONTENT_PT: AppContent = {
   },
   personalInfo: {
     ...COMMON_DATA,
-    role: "Desenvolvedor Front-end (futuro especialista em JavaScript) | React | Typescript",
+    role: "Desenvolvedor Front-end Pleno",
     location: "Londrina, Paraná, Brasil",
-    summary: `Sou um Desenvolvedor Front-end apaixonado por transformar requisitos de negócio em interfaces escaláveis, resilientes e de alta performance. Com sólida experiência no ecossistema React, foco na criação de componentes reutilizáveis e acessíveis que garantem a melhor experiência para o usuário.
+    summary: `Sou desenvolvedor front-end e há mais de quatro anos construo aplicações web e mobile. Trabalho com React, Next.js, React Native e TypeScript, com atenção à acessibilidade, ao desempenho e à facilidade de manter o código.
 
-Atualmente, na X-Brain Software Development, atuo no desenvolvimento de sistemas de missão crítica para a Claro. Meu trabalho impacta diretamente tanto a operação interna (sistemas de vendas e gestão de funcionários) quanto o cliente final, através de formulários e fluxos de vendas externos de alto volume. Busco, um dia, me tornar um desenvolvedor full-stack especialista em JavaScript, atualmente estou focando meus estudos em me especializar na linguagem.`
+Hoje, na Accellog Global Technology, desenvolvo produtos SaaS para transporte e logística, de portais de autoatendimento a aplicativos usados no dia a dia da operação. Antes, na X-Brain, trabalhei em sistemas da Claro para vendas, chamadas e gestão interna.`
   },
   experiences: [
     {
-      company: "X-Brain Desenvolvimento de Sistemas",
-      role: "Desenvolvedor de front-end",
-      period: "julho de 2022 - Presente",
-      location: "Londrina, Paraná, Brasil",
+      company: "Accellog Global Technology",
+      role: "Desenvolvedor Front-end",
+      period: "maio de 2026 - Presente",
+      location: "Remoto",
       description: [
-        "Atuação direta no projeto da Claro, desenvolvendo sistemas utilizados para operações críticas de vendas, realização de ligações e controle interno de funcionários.",
-        "Desenvolvimento de interfaces escaláveis com React e Redux para portais de autoatendimento e formulários externos utilizados diretamente por clientes finais da Claro.",
-        "Construção de componentes reutilizáveis e acessíveis, focados na experiência do usuário e eficiência operacional.",
-        "Colaboração em equipes ágeis multidisciplinares para levantamento de requisitos técnicos e alinhamento com os objetivos de negócio do cliente."
+        "Desenvolvo aplicações web e mobile no modelo SaaS para empresas de transporte e logística com Next.js, React Native e Redux.",
+        "Crio componentes reutilizáveis e acessíveis para portais de autoatendimento, formulários externos e fluxos operacionais.",
+        "Colaboro com equipes de diferentes áreas para definir requisitos técnicos e evoluir a arquitetura do front-end."
       ]
     },
     {
       company: "X-Brain Desenvolvimento de Sistemas",
-      role: "Estagiário",
+      role: "Desenvolvedor Front-end",
+      period: "julho de 2022 - abril de 2026",
+      location: "Londrina, Paraná, Brasil",
+      description: [
+        "Desenvolvi portais, dashboards e formulários com React, Redux, JavaScript e TypeScript para sistemas da Claro, incluindo operações de vendas, gestão interna e fluxos externos de alto volume.",
+        "Refatorei telas e componentes críticos para reaproveitar código e ajudar a reduzir o tempo de renderização dos dashboards.",
+        "Integrei um fluxo via WebSocket para acompanhar em tempo real o início, o status e o encerramento de chamadas com clientes.",
+        "Trabalhei com equipes ágeis para conciliar regras de negócio, requisitos técnicos e usabilidade nas ferramentas usadas pela operação."
+      ]
+    },
+    {
+      company: "X-Brain Desenvolvimento de Sistemas",
+      role: "Estagiário de Front-end",
       period: "abril de 2022 - julho de 2022",
       location: "Londrina, Paraná, Brasil",
       description: [
-        "Buscando mais experiência e aprendizado desenvolvi componentes e features que aumentavam minhas capacidades como desenvolvedor e implementavam soluções que melhoram a experiência do usuário e a usabilidade dos nossos sistemas."
+        "Desenvolvi componentes e funcionalidades para melhorar a usabilidade das ferramentas internas."
       ]
     },
     {
       company: "TradeTool",
-      role: "Desenvolvedor de software",
+      role: "Desenvolvedor de Software",
       period: "dezembro de 2021 - maio de 2022",
       location: "Londrina, Paraná, Brasil",
       description: [
-        "Co-criação da plataforma que foi finalista no INOVA SENAI, competição de tecnologia realizada em parceria com o SENAI.",
-        "Um Marketplace para gamers que desejam vender ou comprar contas, trocar itens em seus jogos, visando segurança, melhor experiência de usuário e um novo design para o mercado."
+        "Ajudei a criar um marketplace para compra, venda e troca de contas e itens de jogos, com foco em segurança e experiência do usuário. O projeto foi finalista no INOVA SENAI."
       ]
     }
   ],
   education: [
+    {
+      institution: "MBA USP/Esalq",
+      degree: "MBA em Engenharia de Software",
+      period: "2024 - 2026"
+    },
     {
       institution: "Rocketseat",
       degree: "Certificados - Next.js, React.js, Node.js, TypeScript",
@@ -85,7 +93,7 @@ Atualmente, na X-Brain Software Development, atuo no desenvolvimento de sistemas
     {
       institution: "Universidade Positivo",
       degree: "Curso Superior de Tecnologia (CST), Tecnologia da Informação",
-      period: "2022 - 2024"
+      period: "2022 - 2025"
     },
     {
       institution: "Digital Innovation One Inc.",
@@ -93,7 +101,10 @@ Atualmente, na X-Brain Software Development, atuo no desenvolvimento de sistemas
       period: "2021"
     }
   ],
-  skills: COMMON_DATA.skills,
+  skills: [
+    { category: "Front-end e mobile", items: FRONT_END_SKILLS },
+    { category: "Integração e práticas", items: [...INTEGRATION_SKILLS, "APIs REST", "Acessibilidade", "Desempenho"] }
+  ],
   books: [
     {
       title: "Designing Data-Intensive Applications (2ª edição)",
@@ -153,32 +164,43 @@ export const CONTENT_EN: AppContent = {
   },
   personalInfo: {
     ...COMMON_DATA,
-    role: "Front-end Developer (Future JS Specialist) | React | Typescript",
+    role: "Mid-Level Front-end Developer",
     location: "Londrina, Paraná, Brazil",
-    summary: `I am a Front-end Developer passionate about transforming business requirements into scalable, resilient, and high-performance interfaces. With solid experience in the React ecosystem, I focus on creating reusable and accessible components that ensure the best user experience.
+    summary: `I'm a front-end developer with over four years of experience building web and mobile applications. I work with React, Next.js, React Native, and TypeScript, with a focus on accessibility, performance, and maintainable code.
 
-    Currently, at X-Brain Software Development, I work on mission-critical systems for Claro. My work directly impacts both internal operations (sales systems and employee management) and the end customer, through high-volume external sales flows and forms. Looking for, one day, being a full-stack developer specialized in JavaScript, currently focusing my studies on specializing in the language.`
+At Accellog Global Technology, I build SaaS products for transportation and logistics, from self-service portals to apps used in day-to-day operations. Previously, at X-Brain, I worked on Claro's systems for sales, phone calls, and internal operations.`
   },
   experiences: [
     {
-      company: "X-Brain Software Development",
+      company: "Accellog Global Technology",
       role: "Front-end Developer",
-      period: "July 2022 - Present",
-      location: "Londrina, Paraná, Brazil",
+      period: "May 2026 - Present",
+      location: "Remote",
       description: [
-        "Direct involvement in the Claro project, developing systems used for critical sales operations, call handling, and internal employee control.",
-        "Development of scalable interfaces with React and Redux for self-service portals and external forms used directly by Claro's end customers.",
-        "Construction of reusable and accessible components, focused on user experience and operational efficiency.",
-        "Collaboration in multidisciplinary agile teams to gather technical requirements and align with the client's business objectives."
+        "I build SaaS web and mobile applications for transportation and logistics companies with Next.js, React Native, and Redux.",
+        "I create reusable, accessible components for self-service portals, customer-facing forms, and operational workflows.",
+        "I work with teams across disciplines to define technical requirements and improve the front-end architecture."
       ]
     },
     {
       company: "X-Brain Software Development",
-      role: "Intern",
+      role: "Front-end Developer",
+      period: "July 2022 - April 2026",
+      location: "Londrina, Paraná, Brazil",
+      description: [
+        "I built portals, dashboards, and forms with React, Redux, JavaScript, and TypeScript for Claro's sales, internal operations, and high-volume customer-facing workflows.",
+        "I refactored key screens and components to make code easier to reuse and help reduce dashboard render times.",
+        "I integrated WebSocket updates to track the start, status, and end of customer calls in real time.",
+        "I worked with agile teams to balance business rules, technical requirements, and usability in the tools used by operations teams."
+      ]
+    },
+    {
+      company: "X-Brain Software Development",
+      role: "Front-end Intern",
       period: "April 2022 - July 2022",
       location: "Londrina, Paraná, Brazil",
       description: [
-        "Seeking more experience and learning, I developed components and features that increased my capabilities as a developer and implemented solutions improving user experience and system usability."
+        "I built components and features to make internal tools easier to use."
       ]
     },
     {
@@ -187,12 +209,16 @@ export const CONTENT_EN: AppContent = {
       period: "December 2021 - May 2022",
       location: "Londrina, Paraná, Brazil",
       description: [
-        "Co-creation of the platform that was a finalist in INOVA SENAI, a technology competition held in partnership with SENAI.",
-        "A Marketplace for gamers wishing to sell or buy accounts, trade items in their games, aiming for security, better user experience, and a new design for the market."
+        "I helped build a marketplace for buying, selling, and trading gaming accounts and items, with a focus on security and ease of use. The project was an INOVA SENAI finalist."
       ]
     }
   ],
   education: [
+    {
+      institution: "MBA USP/Esalq",
+      degree: "MBA in Software Engineering",
+      period: "2024 - 2026"
+    },
     {
       institution: "Rocketseat",
       degree: "Certificates - Next.js, React.js, Node.js, TypeScript",
@@ -201,7 +227,7 @@ export const CONTENT_EN: AppContent = {
     {
       institution: "Universidade Positivo",
       degree: "Technologist Degree, Information Technology",
-      period: "2022 - 2024"
+      period: "2022 - 2025"
     },
     {
       institution: "Digital Innovation One Inc.",
@@ -210,8 +236,8 @@ export const CONTENT_EN: AppContent = {
     }
   ],
   skills: [
-    { category: "Tech Stack", items: COMMON_DATA.skills[0].items },
-    { category: "Methodologies & Others", items: COMMON_DATA.skills[1].items }
+    { category: "Front-end and mobile", items: FRONT_END_SKILLS },
+    { category: "Integration and practices", items: [...INTEGRATION_SKILLS, "REST APIs", "Accessibility", "Performance"] }
   ],
   books: [
     {
