@@ -12,7 +12,7 @@ This interview focuses on what changed and why. For the extension from the begin
 
 **Where was the extension before 0.3.0?**
 
-It took two steps. Version 0.1.0, from July, was read-only: it listed stashes and showed the changed files and the diff, without changing anything in Git. Version 0.2.0, also from July, brought the first actions that touch the working tree, Apply and Pop, with confirmation and dedicated conflict handling. First you could see, then apply. Creating and deleting were still missing.
+It took two steps. Version 0.1.0, from July, was read-only: it listed stashes and showed the changed files and the diff, without changing anything in Git. Version 0.2.0, also from July, brought the first actions that touch the working tree, Apply and Pop, with confirmation and dedicated conflict handling. 0.2.0 also fixed an annoyance in workspaces with several folders: the extension showed a red error banner, repeated on every action, just to say it was using the first folder. Now that notice appears once, as an unobtrusive VS Code notification. First you could see, then apply. Creating and deleting were still missing.
 
 **What is in 0.3.0?**
 
@@ -29,7 +29,7 @@ Before, the extension helped you understand and recover what you had stashed, bu
 
 **Deleting a stash cannot be undone. How does the interface show that?**
 
-Drop and Clear all require a strong confirmation. A modal dialog warns that the action is permanent, and the button says exactly what will happen: "Delete" for one stash, "Delete all" for every one. Git only runs after the click. Apply and Pop keep the simpler confirmation, because they do not delete anything you cannot get back: Pop only removes the stash when it applies without conflicts.
+Drop and Clear all require a strong confirmation. A modal dialog warns that the action is permanent, and the button says exactly what will happen. For one stash, the title asks "Delete stash@{0}?" and the button is "Delete". For all of them, the title includes the count, as in "Delete all 3 stashes?", and the button is "Delete all". Git only runs after the click. Apply and Pop keep the simpler confirmation, because they do not delete anything you cannot get back: Pop only removes the stash when it applies without conflicts.
 
 **Why does the selection reset after creating or deleting a stash?**
 
@@ -45,9 +45,9 @@ Four steps, in order: type-checking, tests, build, and packaging the extension w
 
 **And what happened on the first run?**
 
-It failed. The test script passed the file pattern in quotes, leaving the glob for Node's test runner to expand. That feature only exists in newer Node versions. It passed on my machine. On GitHub Actions, set up with Node 20, the runner could not find the test files.
+It failed. The test script passed the file pattern in quotes, `"test/**/*.test.ts"`, leaving the glob for Node's test runner to expand. That feature only exists from Node 21 onward. In the development environment, on Node 22, the tests passed. On GitHub Actions, set up with Node 20, the pattern became a literal path, the runner reported it could not find `test/**/*.test.ts`, and the test step failed.
 
-The fix was to drop the quotes and let the shell expand the pattern, which works on any version. Today the script is `node --import tsx --test test/*.test.ts`. It was the best possible demonstration of why CI is worth having: the first problem it caught was an environment difference I would never have seen on my own machine.
+The fix was to drop the quotes and let the shell expand the pattern, which works on any version. Today the script is `node --import tsx --test test/*.test.ts`. It was the best possible demonstration of why CI is worth having: the first problem it caught was an environment difference that never showed up where the code was written.
 
 **Can you install the extension from the marketplace yet?**
 

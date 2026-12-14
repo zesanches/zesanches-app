@@ -12,7 +12,7 @@ Nesta entrevista, o foco é o que mudou e por quê. Para conhecer a extensão de
 
 **Onde a extensão estava antes da 0.3.0?**
 
-Foram dois passos. A 0.1.0, de julho, só lia: listava os stashes, mostrava os arquivos alterados e o diff, sem alterar nada no Git. A 0.2.0, também de julho, trouxe as primeiras ações que mexem no *working tree*, Apply e Pop, com confirmação e um tratamento próprio para conflito. Primeiro dava para ver, depois aplicar. Faltava criar e apagar.
+Foram dois passos. A 0.1.0, de julho, só lia: listava os stashes, mostrava os arquivos alterados e o diff, sem alterar nada no Git. A 0.2.0, também de julho, trouxe as primeiras ações que mexem no *working tree*, Apply e Pop, com confirmação e um tratamento próprio para conflito. A 0.2.0 também corrigiu um incômodo em workspaces com várias pastas: a extensão mostrava um banner vermelho de erro, repetido a cada ação, só para avisar que estava usando a primeira pasta. Agora esse aviso aparece uma única vez, numa notificação discreta do VS Code. Primeiro dava para ver, depois aplicar. Faltava criar e apagar.
 
 **O que entrou na 0.3.0?**
 
@@ -29,7 +29,7 @@ Antes, a extensão ajudava a entender e recuperar o que estava guardado, mas cri
 
 **Apagar um stash não tem volta. Como isso aparece na interface?**
 
-Drop e Clear all exigem uma confirmação forte. Um diálogo modal avisa que a ação é permanente, e o botão diz exatamente o que vai acontecer: "Delete" para um stash, "Delete all" para todos. O Git só roda depois do clique. Apply e Pop continuam com a confirmação simples, porque não apagam nada que não possa ser recuperado: o Pop só remove o stash quando aplica sem conflito.
+Drop e Clear all exigem uma confirmação forte. Um diálogo modal avisa que a ação é permanente, e o botão diz exatamente o que vai acontecer. Para um stash, o título pergunta "Delete stash@{0}?" e o botão é "Delete". Para todos, o título traz a quantidade, como "Delete all 3 stashes?", e o botão é "Delete all". O Git só roda depois do clique. Apply e Pop continuam com a confirmação simples, porque não apagam nada que não possa ser recuperado: o Pop só remove o stash quando aplica sem conflito.
 
 **Por que a seleção volta ao início depois de criar ou apagar um stash?**
 
@@ -45,9 +45,9 @@ Quatro etapas, em sequência: checagem de tipos, testes, build e empacotamento d
 
 **E o que aconteceu na primeira execução?**
 
-Falhou. O script de testes passava o padrão dos arquivos entre aspas, deixando para o runner de testes do Node expandir o glob. Esse recurso só existe em versões mais novas do Node. Na minha máquina passava. No GitHub Actions, configurado com Node 20, o runner não encontrava os arquivos de teste.
+Falhou. O script de testes passava o padrão dos arquivos entre aspas, `"test/**/*.test.ts"`, deixando para o runner de testes do Node expandir o glob. Esse recurso só existe a partir do Node 21. No ambiente de desenvolvimento, com Node 22, os testes passavam. No GitHub Actions, configurado com Node 20, o padrão virou um caminho literal, o runner respondeu que não encontrava `test/**/*.test.ts` e a etapa de testes falhou.
 
-A correção foi tirar as aspas e deixar o shell expandir o padrão, o que funciona em qualquer versão. Hoje o script é `node --import tsx --test test/*.test.ts`. Foi a melhor demonstração possível de por que vale ter CI: o primeiro problema que ele pegou era uma diferença de ambiente que eu não teria visto na minha máquina.
+A correção foi tirar as aspas e deixar o shell expandir o padrão, o que funciona em qualquer versão. Hoje o script é `node --import tsx --test test/*.test.ts`. Foi a melhor demonstração possível de por que vale ter CI: o primeiro problema que ele pegou era uma diferença de ambiente que não aparecia onde o código foi escrito.
 
 **A extensão já pode ser instalada pela loja?**
 
