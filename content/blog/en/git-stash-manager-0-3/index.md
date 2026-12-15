@@ -1,6 +1,6 @@
 ---
 title: "Git Stash Manager 0.3.0: create, drop and clear stashes without leaving the editor"
-date: "2026-12-14"
+date: "2026-12-15"
 excerpt: "Version 0.3.0 completes the stash cycle in VS Code: create, inspect, apply and delete. In this interview, what changed, why the selection resets, and what CI caught on its very first run."
 tags: ["VS Code", "Git", "TypeScript", "CI", "Extensions"]
 author: "José Sanches"

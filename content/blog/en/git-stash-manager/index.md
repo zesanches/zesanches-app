@@ -1,6 +1,6 @@
 ---
 title: "Git Stash Manager: an interview about the extension that shows what you left in the stash"
-date: "2026-12-14"
+date: "2026-12-15"
 excerpt: "A conversation about Git Stash Manager, a VS Code extension that lists your stashes, shows each one's files and diff, and only touches Git after you confirm."
 tags: ["VS Code", "Git", "TypeScript", "React", "Extensions"]
 author: "José Sanches"
