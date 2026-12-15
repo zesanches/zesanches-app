@@ -3,7 +3,7 @@ title: "Function vs Arrow Function: The Difference That Goes Way Beyond Syntax"
 date: "2026-08-14"
 excerpt: "Swapping `function` for `() =>` looks like a purely stylistic choice, but it completely changes how `this`, `arguments`, and even `new` behave. Here's the mechanism behind it, before it breaks your code in production."
 tags: ["JavaScript", "Functions", "This", "Fundamentals"]
-author: "José Sanches"
+author: "José Sanches Malassise"
 ---
 
 If you've ever copied a method from a class, swapped `function` for an arrow function "because it looks more modern," and watched the code break for no obvious reason, you're not alone. It's one of the most common traps in modern JavaScript: arrow functions and traditional functions look interchangeable, but they aren't. The difference isn't cosmetic — it's structural, and it reaches directly into how the JavaScript engine resolves `this`, `arguments`, and even the very concept of "constructing an object."

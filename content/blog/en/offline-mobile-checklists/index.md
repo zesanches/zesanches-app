@@ -3,7 +3,7 @@ title: "The checklist that disappeared offline"
 date: "2026-11-26"
 excerpt: "The last step was saved on the device, but the screen waited for the API to show it as pending. What that bug taught us about local queues, upload retries, and testing in airplane mode."
 tags: ["React Native", "Mobile", "Offline", "Synchronization"]
-author: "José Sanches"
+author: "José Sanches Malassise"
 ---
 
 An operator completed two of the three steps in an inspection checklist while online. Then they turned off Wi-Fi and mobile data, filled in the third step, and tapped **Finish step**. The app returned to the appointments list without a message. The card was still tappable, and reopening the checklist showed a blank final step. The connection came back, and the checklist still sat unsent.

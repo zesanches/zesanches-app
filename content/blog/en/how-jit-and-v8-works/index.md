@@ -3,7 +3,7 @@ title: "Under the Hood: How V8 and JIT Supercharge JavaScript"
 date: "2026-01-07"
 excerpt: "For a long time, JavaScript was considered a slow language. Today, we run 3D games and complex servers on it. The secret? The V8 engine and its Just-In-Time (JIT) compilation tricks."
 tags: ["JavaScript", "V8", "Performance", "JIT"]
-author: "José Sanches"
+author: "José Sanches Malassise"
 ---
 
 For a long time, JavaScript was stigmatized as a slow language, unsuitable for heavy tasks. The revolution that allowed JS to run everything from browser games to Node.js servers wasn't a change in the language's syntax, but in the engineering of its **engines**.

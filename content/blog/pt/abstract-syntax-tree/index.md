@@ -3,7 +3,7 @@ title: "A Estrutura por Trás do Código: Desvendando a AST (Abstract Syntax Tre
 date: "2026-01-02"
 excerpt: "Depois que o motor do JavaScript transforma seu código em tokens, ele precisa dar sentido a essa lista. É aqui que entra a Árvore de Sintaxe Abstrata (AST), a espinha dorsal de quase todas as ferramentas que usamos hoje."
 tags: ["JavaScript", "Compiladores", "Engenharia de Software", "Babel"]
-author: "José Sanches"
+author: "José Sanches Malassise"
 ---
 
 No artigo anterior, vimos como o motor do JavaScript quebra o texto bruto em **tokens** através da análise léxica. Mas uma lista de tokens como `[let, a, =, 10]` ainda é "burra". Para o motor entender que você está declarando uma variável e atribuindo um valor a ela, ele precisa de hierarquia.

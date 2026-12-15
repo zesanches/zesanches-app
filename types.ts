@@ -31,6 +31,14 @@ export interface BlogPost {
   tags: string[];
 }
 
+export interface Project {
+  name: string;
+  description: string;
+  tech: string[];
+  repoUrl?: string;
+  liveUrl?: string;
+}
+
 export interface Skill {
   category: string;
   items: string[];
@@ -55,6 +63,9 @@ export interface AppContent {
   };
   headers: {
     skills: string;
+    projects: string;
+    viewCode: string;
+    viewLive: string;
     education: string;
     experience: string;
     experienceSub: string;
@@ -65,6 +76,7 @@ export interface AppContent {
     readArticle: string;
   };
   personalInfo: PersonalInfo;
+  projects: Project[];
   experiences: Experience[];
   education: Education[];
   skills: Skill[];

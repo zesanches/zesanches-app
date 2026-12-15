@@ -3,7 +3,7 @@ title: "The Architecture Behind the Code: Unmasking the AST (Abstract Syntax Tre
 date: "2026-01-02"
 excerpt: "After the JavaScript engine transforms your code into tokens, it needs to make sense of that list. This is where the Abstract Syntax Tree (AST) comes in—the backbone of nearly every tool we use today."
 tags: ["JavaScript", "Compilers", "Software Engineering", "Babel"]
-author: "José Sanches"
+author: "José Sanches Malassise"
 ---
 
 In the previous article, we explored how the JavaScript engine breaks raw text into **tokens** through lexical analysis. However, a list of tokens like `[let, a, =, 10]` is still "dumb." For the engine to understand that you are declaring a variable and assigning it a value, it requires hierarchy.

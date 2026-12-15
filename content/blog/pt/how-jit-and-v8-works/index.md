@@ -3,7 +3,7 @@ title: "Por Baixo do Capô: Como o V8 e o JIT Aceleram o JavaScript"
 date: "2026-01-07"
 excerpt: "Durante muito tempo, o JavaScript foi considerado uma linguagem lenta. Hoje, rodamos jogos 3D e servidores complexos nele. O segredo? O motor V8 e seus truques de compilação Just-In-Time (JIT)."
 tags: ["JavaScript", "V8", "Performance", "JIT"]
-author: "José Sanches"
+author: "José Sanches Malassise"
 ---
 
 Durante muito tempo, o JavaScript foi estigmatizado como uma linguagem lenta, inadequada para tarefas pesadas. A grande revolução que permitiu ao JS rodar desde jogos no navegador até servidores com Node.js não foi uma mudança na sintaxe da linguagem, mas sim na engenharia dos **motores (engines)**.

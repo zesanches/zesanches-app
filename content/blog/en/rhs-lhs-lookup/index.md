@@ -3,7 +3,7 @@ title: "RHS and LHS Lookup: How JavaScript Actually Finds Your Variables"
 date: "2026-02-19"
 excerpt: "Ever wondered what happens behind the scenes when JavaScript encounters a variable in your code? LHS and RHS lookups are the invisible mechanism that decides between assigning a value or retrieving one — and understanding this changes how you read errors."
 tags: ["JavaScript", "Scope", "Engine", "YDKJS"]
-author: "José Sanches"
+author: "José Sanches Malassise"
 ---
 
 When we write `var a = 2`, it looks like a single operation. But under the hood, the JavaScript engine performs **two distinct operations**: one for assignment and another for lookup. This distinction is the heart of what Kyle Simpson calls **LHS Lookup** and **RHS Lookup** in his book *You Don't Know JS: Scope & Closures*.
