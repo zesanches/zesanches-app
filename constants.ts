@@ -106,7 +106,7 @@ Hoje, na Accellog Global Technology, desenvolvo produtos SaaS para transporte e 
     {
       institution: "Rocketseat",
       degree: "Certificados - Next.js, React.js, Node.js, TypeScript",
-      period: "2025 - 2026"
+      period: "2024 - 2026"
     },
     {
       institution: "Universidade Positivo",
