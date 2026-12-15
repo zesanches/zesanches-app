@@ -13,10 +13,29 @@ interface AppContextType {
   content: AppContent;
 }
 
+const isLanguage = (value: string | null): value is Language => value === 'pt' || value === 'en';
+
+// Order: ?lang= in the URL (shareable link), then the visitor's saved choice,
+// then the browser language. Anyone whose browser isn't in Portuguese gets English.
+const getInitialLanguage = (): Language => {
+  const fromUrl = new URLSearchParams(window.location.search).get('lang');
+  if (isLanguage(fromUrl)) return fromUrl;
+
+  const saved = localStorage.getItem('language');
+  if (isLanguage(saved)) return saved;
+
+  const browserLanguages = navigator.languages?.length ? navigator.languages : [navigator.language];
+  return browserLanguages[0]?.toLowerCase().startsWith('pt') ? 'pt' : 'en';
+};
+
 const AppContext = createContext<AppContextType | undefined>(undefined);
 
 export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children }) => {
-  const [language, setLanguage] = useState<Language>('pt');
+  const [language, setLanguage] = useState<Language>(getInitialLanguage);
+
+  useEffect(() => {
+    document.documentElement.lang = language === 'pt' ? 'pt-BR' : 'en';
+  }, [language]);
   const [theme, setTheme] = useState<Theme>('light');
 
   useEffect(() => {
@@ -31,7 +50,11 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
   }, []);
 
   const toggleLanguage = () => {
-    setLanguage((prev) => (prev === 'pt' ? 'en' : 'pt'));
+    setLanguage((prev) => {
+      const next = prev === 'pt' ? 'en' : 'pt';
+      localStorage.setItem('language', next);
+      return next;
+    });
   };
 
   const toggleTheme = () => {

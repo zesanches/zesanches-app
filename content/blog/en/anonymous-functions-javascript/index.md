@@ -3,7 +3,7 @@ title: "Anonymous Functions in JavaScript: Benefits, Pitfalls, and When to Use T
 date: "2026-02-28"
 excerpt: "Anonymous functions are everywhere in modern JavaScript — but do you really know when they help and when they hurt? Let's break down their advantages, disadvantages, and the scenarios where each approach shines."
 tags: ["JavaScript", "Functions", "Arrow Functions", "Best Practices", "Fundamentals"]
-author: "José Sanches"
+author: "José Sanches Malassise"
 ---
 
 Anonymous functions are so ubiquitous in modern JavaScript that most developers use them on autopilot — a callback here, an arrow function there, and before you know it, the entire codebase is a chain of nameless `() => {}`. Does it work? Sure. But at what cost?

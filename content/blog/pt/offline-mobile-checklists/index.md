@@ -3,7 +3,7 @@ title: "O checklist que sumia sem internet"
 date: "2026-11-26"
 excerpt: "A última etapa estava salva no aparelho, mas a tela esperava a API para mostrar a pendência. O que esse bug ensinou sobre filas locais, tentativas de envio e testes em modo avião."
 tags: ["React Native", "Mobile", "Offline", "Sincronização"]
-author: "José Sanches"
+author: "José Sanches Malassise"
 ---
 
 O operador preencheu duas das três etapas de um checklist de inspeção com internet. Desligou o Wi-Fi e os dados móveis, respondeu à terceira etapa e tocou em **Finalizar etapa**. O app voltou para a lista de agendamentos sem aviso. O cartão continuava disponível para abrir e, quando ele voltou ao checklist, a última etapa apareceu em branco. A conexão voltou e o checklist continuou sem ser enviado.

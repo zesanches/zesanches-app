@@ -1,7 +1,7 @@
 import { AppContent } from './types';
 
 const COMMON_DATA = {
-  name: "José Sanches",
+  name: "José Sanches Malassise",
   email: "josemanoelmalassise@gmail.com",
   linkedin: "https://www.linkedin.com/in/jose-malassise",
   github: "https://github.com/zesanches"
@@ -19,6 +19,9 @@ export const CONTENT_PT: AppContent = {
   },
   headers: {
     skills: 'Competências',
+    projects: 'Projetos',
+    viewCode: 'Código',
+    viewLive: 'Ver site',
     education: 'Formação Acadêmica',
     experience: 'Experiência Profissional',
     experienceSub: 'Minha trajetória construindo interfaces e resolvendo problemas.',
@@ -36,6 +39,21 @@ export const CONTENT_PT: AppContent = {
 
 Hoje, na Accellog Global Technology, desenvolvo produtos SaaS para transporte e logística, de portais de autoatendimento a aplicativos usados no dia a dia da operação. Antes, na X-Brain, trabalhei em sistemas da Claro para vendas, chamadas e gestão interna.`
   },
+  projects: [
+    {
+      name: "Git Stash Manager",
+      description: "Extensão do VS Code para encontrar, inspecionar e aplicar stashes do Git sem sair do editor. Mostra o diff lado a lado ou unificado, e toda ação que altera o repositório pede confirmação.",
+      tech: ["TypeScript", "React", "VS Code API", "Git"],
+      repoUrl: "https://github.com/Tesserato-Software/git-stash-manager"
+    },
+    {
+      name: "Este portfólio",
+      description: "Site pessoal com blog bilíngue em Markdown, tema claro e escuro e idioma escolhido pelo navegador do visitante.",
+      tech: ["React", "TypeScript", "Vite", "Tailwind CSS"],
+      repoUrl: "https://github.com/zesanches/zesanches-app",
+      liveUrl: "https://jose.tesserato.space"
+    }
+  ],
   experiences: [
     {
       company: "Accellog Global Technology",
@@ -153,6 +171,9 @@ export const CONTENT_EN: AppContent = {
   },
   headers: {
     skills: 'Skills',
+    projects: 'Projects',
+    viewCode: 'Code',
+    viewLive: 'Live site',
     education: 'Education',
     experience: 'Professional Experience',
     experienceSub: 'My journey building interfaces and solving problems.',
@@ -170,6 +191,21 @@ export const CONTENT_EN: AppContent = {
 
 At Accellog Global Technology, I build SaaS products for transportation and logistics, from self-service portals to apps used in day-to-day operations. Previously, at X-Brain, I worked on Claro's systems for sales, phone calls, and internal operations.`
   },
+  projects: [
+    {
+      name: "Git Stash Manager",
+      description: "A VS Code extension to find, inspect, and apply Git stashes without leaving the editor. It shows split or unified diffs, and every action that changes the repository asks for confirmation first.",
+      tech: ["TypeScript", "React", "VS Code API", "Git"],
+      repoUrl: "https://github.com/Tesserato-Software/git-stash-manager"
+    },
+    {
+      name: "This portfolio",
+      description: "My personal site, with a bilingual Markdown blog, light and dark themes, and a language picked from the visitor's browser.",
+      tech: ["React", "TypeScript", "Vite", "Tailwind CSS"],
+      repoUrl: "https://github.com/zesanches/zesanches-app",
+      liveUrl: "https://jose.tesserato.space"
+    }
+  ],
   experiences: [
     {
       company: "Accellog Global Technology",

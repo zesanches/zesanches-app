@@ -3,7 +3,7 @@ title: "Funções Anônimas em JavaScript: Vantagens, Armadilhas e Quando Usar"
 date: "2026-02-28"
 excerpt: "Funções anônimas estão em todo lugar no JavaScript moderno — mas será que você sabe quando elas ajudam e quando atrapalham? Vamos dissecar suas vantagens, desvantagens e os cenários onde cada abordagem brilha."
 tags: ["JavaScript", "Funções", "Arrow Functions", "Boas Práticas", "Fundamentos"]
-author: "José Sanches"
+author: "José Sanches Malassise"
 ---
 
 Funções anônimas são tão onipresentes no JavaScript moderno que muitos desenvolvedores as usam por reflexo — sem pensar duas vezes. Um callback aqui, uma arrow function ali, e de repente o código inteiro é uma sequência de `() => {}` sem nome algum. Funciona? Funciona. Mas a que custo?

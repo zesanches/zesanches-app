@@ -1,11 +1,11 @@
 import React from 'react';
-import { MapPin, GraduationCap } from '@phosphor-icons/react';
+import { MapPin, GraduationCap, GithubLogo, ArrowUpRight } from '@phosphor-icons/react';
 import FadeWrapper from '../components/FadeWrapper';
 import { useAppContext } from '../contexts/AppContext';
 
 const About: React.FC = () => {
   const { content } = useAppContext();
-  const { personalInfo, skills, education, headers } = content;
+  const { personalInfo, projects, skills, education, headers } = content;
 
   return (
     <FadeWrapper>
@@ -19,6 +19,51 @@ const About: React.FC = () => {
           <div className="mt-4 flex items-center text-sm text-secondary gap-2 opacity-70">
             <MapPin size={16} />
             <span>{personalInfo.location}</span>
+          </div>
+        </div>
+
+        <div className="border-t border-accent pt-10">
+          <h2 className="font-serif text-xl text-primary mb-6">{headers.projects}</h2>
+          <div className="space-y-8">
+            {projects.map((project) => (
+              <article key={project.name}>
+                <div className="flex flex-col md:flex-row md:items-baseline md:justify-between gap-2 mb-2">
+                  <h3 className="font-medium text-lg text-primary">{project.name}</h3>
+                  <div className="flex gap-4 text-sm">
+                    {project.repoUrl && (
+                      <a
+                        href={project.repoUrl}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="flex items-center gap-1 text-secondary hover:text-primary transition-colors"
+                      >
+                        <GithubLogo size={16} />
+                        {headers.viewCode}
+                      </a>
+                    )}
+                    {project.liveUrl && (
+                      <a
+                        href={project.liveUrl}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="flex items-center gap-1 text-secondary hover:text-primary transition-colors"
+                      >
+                        <ArrowUpRight size={16} />
+                        {headers.viewLive}
+                      </a>
+                    )}
+                  </div>
+                </div>
+                <p className="text-base font-light text-secondary leading-7 mb-3">{project.description}</p>
+                <div className="flex flex-wrap gap-2">
+                  {project.tech.map((item) => (
+                    <span key={item} className="px-2 py-0.5 bg-surface-hover text-secondary rounded text-xs uppercase tracking-wider">
+                      {item}
+                    </span>
+                  ))}
+                </div>
+              </article>
+            ))}
           </div>
         </div>
 

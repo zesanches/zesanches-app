@@ -3,7 +3,7 @@ title: "Como validei a migração de um painel Next.js, dos testes à cor de uma
 date: "2026-11-16"
 excerpt: "Em três dias úteis, o yarn audit passou de 405 vulnerabilidades para 21. Já para descobrir por que o cabeçalho de uma tabela tinha escurecido, precisei colocar duas versões da aplicação lado a lado."
 tags: ["Next.js", "React", "Tailwind CSS", "Cypress"]
-author: "José Sanches"
+author: "José Sanches Malassise"
 ---
 
 A tabela continuava exibindo os mesmos dados, na mesma ordem. Só o cabeçalho parecia um pouco mais escuro. Se você escrevesse um teste no Cypress para conferir o conteúdo de cada célula, ele passaria nas duas versões. Então como descobrir qual regra de CSS mudou a cor?

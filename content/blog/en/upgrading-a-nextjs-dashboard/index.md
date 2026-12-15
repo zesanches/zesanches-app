@@ -3,7 +3,7 @@ title: "How I verified a Next.js dashboard upgrade, down to the color of a table
 date: "2026-11-16"
 excerpt: "In three working days, the yarn audit count dropped from 405 vulnerabilities to 21. Finding out why a table header had turned darker took running two versions of the dashboard side by side."
 tags: ["Next.js", "React", "Tailwind CSS", "Cypress"]
-author: "José Sanches"
+author: "José Sanches Malassise"
 ---
 
 The table still showed the same data in the same order. Only the header looked a little darker. If you wrote a Cypress test to check the contents of every cell, it would pass on both versions. So how would you find the CSS rule that changed the color?
